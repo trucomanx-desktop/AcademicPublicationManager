@@ -19,6 +19,8 @@ Execute `which academic-publication-manager` to see where it was installed, prob
 ### With pipx (recommended for desktop applications)
 
 ```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
 pipx install academic_publication_manager
 ```
 
